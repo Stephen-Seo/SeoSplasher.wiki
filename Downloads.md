@@ -6,6 +6,8 @@
 
 [Release 1.1 Windows 32-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Win32_1.1.zip)
 
+[Release 1.1 Mac Universal](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_MacUniversal_1.1.zip)
+
 [Release 1.1 Linux 64-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Linux64_1.1.tgz)
 
 [Release 1.1 Linux 32-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Linux32_1.1.tgz)
