@@ -2,24 +2,24 @@
 
 ## Version 1.1
 
-[Release 1.1 Windows 64-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Win64_1.1.zip)
+[Release 1.1 Windows 64-bit](https://www.dropbox.com/s/57lcpz8xw6xv8gh/SeoSplasher_Win64_1.1.zip?dl=0)
 
-[Release 1.1 Windows 32-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Win32_1.1.zip)
+[Release 1.1 Windows 32-bit](https://www.dropbox.com/s/3fnlswq80djiaxf/SeoSplasher_Win32_1.1.zip?dl=0)
 
-[Release 1.1 Mac Universal](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_MacUniversal_1.1.zip)
+[Release 1.1 Mac Universal](https://www.dropbox.com/s/5trhsix7dkj5fmt/SeoSplasher_MacUniversal_1.1.zip?dl=0)
 
-[Release 1.1 Linux 64-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Linux64_1.1.tgz)
+[Release 1.1 Linux 64-bit](https://www.dropbox.com/s/06yp3fzcut55fpf/SeoSplasher_Linux64_1.1.tgz?dl=0)
 
-[Release 1.1 Linux 32-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Linux32_1.1.tgz)
+[Release 1.1 Linux 32-bit](https://www.dropbox.com/s/6obn6iw31mpl01i/SeoSplasher_Linux32_1.1.tgz?dl=0)
 
 ## Version 1.0
 
-[Release 1.0 Windows 64-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Win64_1.0.zip)
+[Release 1.0 Windows 64-bit](https://www.dropbox.com/s/mtoq80tvto5qkw7/SeoSplasher_Win64_1.0.zip?dl=0)
 
-[Release 1.0 Windows 32-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Win32_1.0.zip)
+[Release 1.0 Windows 32-bit](https://www.dropbox.com/s/xk6tix2gfmjcs1i/SeoSplasher_Win32_1.0.zip?dl=0)
 
-[Release 1.0 Mac Universal](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_MacUniversal_1.0.zip)
+[Release 1.0 Mac Universal](https://www.dropbox.com/s/ontfe4tf3pahcyk/SeoSplasher_MacUniversal_1.0.zip?dl=0)
 
-[Release 1.0 Linux 64-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Linux64_1.0.tgz)
+[Release 1.0 Linux 64-bit](https://www.dropbox.com/s/n9ztvu0zj5gclcm/SeoSplasher_Linux64_1.0.tgz?dl=0)
 
-[Release 1.0 Linux 32-bit](https://dl.dropboxusercontent.com/u/43874775/SeoSplasher/SeoSplasher_Linux32_1.0.tgz)
+[Release 1.0 Linux 32-bit](https://www.dropbox.com/s/3xubbz9m63i3kj3/SeoSplasher_Linux32_1.0.tgz?dl=0)
