@@ -1,5 +1,11 @@
 # Downloads
 
+## Version 1.1 (rebuilt 2021-09)
+
+[Release 1.1 Windows 32-bit rebuilt](https://www.dropbox.com/s/uocaaaoipzdx9mr/SeoSplasherWin32_rebuilt.zip?dl=0)
+
+[Release 1.1 Linux 64-bit rebuilt](https://www.dropbox.com/s/5j3hn6co689f3o0/SeoSplasherLinux64_rebuilt.tar.xz?dl=0)
+
 ## Version 1.1
 
 [Release 1.1 Windows 64-bit](https://www.dropbox.com/s/57lcpz8xw6xv8gh/SeoSplasher_Win64_1.1.zip?dl=0)
