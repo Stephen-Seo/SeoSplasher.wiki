@@ -6,6 +6,8 @@
 
 [Release 1.1 Linux 64-bit rebuilt](https://www.dropbox.com/s/5j3hn6co689f3o0/SeoSplasherLinux64_rebuilt.tar.xz?dl=0)
 
+[Release 1.1 Linux 64-bit AppImage rebuilt](https://www.dropbox.com/s/9lmixf1aus5uliz/SeoSplasher-1.1-x86_64.AppImage?dl=0)
+
 ## Version 1.1
 
 [Release 1.1 Windows 64-bit](https://www.dropbox.com/s/57lcpz8xw6xv8gh/SeoSplasher_Win64_1.1.zip?dl=0)
