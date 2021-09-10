@@ -1,5 +1,11 @@
 # Downloads
 
+## Version 1.2
+
+[Release 1.2 Windows 32-bit](https://www.dropbox.com/s/uf7cque4jn3ahf8/SeoSplasher-1.2-win32.zip?dl=0)
+
+[Release 1.2 Linux 64-bit AppImage](https://www.dropbox.com/s/pipecazmflgoehs/SeoSplasher-1.2-x86_64.AppImage?dl=0)
+
 ## Version 1.1 (rebuilt 2021-09)
 
 [Release 1.1 Windows 32-bit rebuilt](https://www.dropbox.com/s/uocaaaoipzdx9mr/SeoSplasherWin32_rebuilt.zip?dl=0)
