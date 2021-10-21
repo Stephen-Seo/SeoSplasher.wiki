@@ -1,5 +1,11 @@
 # Downloads
 
+## Version 1.5
+
+[Release 1.5 Windows 32-bit](https://www.dropbox.com/s/uiua6w4i84hsrcc/SeoSplasher-1.5-win32.zip?dl=0)
+
+[Release 1.5 Linux 64-bit AppImage](https://www.dropbox.com/s/pqwxo34y8d0nejd/SeoSplasher-1.5-x86_64.AppImage?dl=0)
+
 ## Version 1.4
 
 [Release 1.4 Windows 32-bit](https://www.dropbox.com/s/fzk8lnw4npotz0j/SeoSplasher-1.4-win32.zip?dl=0)
