@@ -4,6 +4,9 @@
 
 [Release 1.5 Windows 32-bit](https://www.dropbox.com/s/uiua6w4i84hsrcc/SeoSplasher-1.5-win32.zip?dl=0)
 
+1.5 was released with debugging symbols in the binary by mistake for the AppImage. 1.5.1 is a rebuild in Release mode.  
+[Release 1.5.1 Linux 64-bit AppImage](https://www.dropbox.com/s/giebz88x8htfkvc/SeoSplasher-1.5.1-x86_64.AppImage?dl=0)
+
 [Release 1.5 Linux 64-bit AppImage](https://www.dropbox.com/s/pqwxo34y8d0nejd/SeoSplasher-1.5-x86_64.AppImage?dl=0)
 
 ## Version 1.4
